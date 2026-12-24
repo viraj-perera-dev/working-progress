@@ -6,8 +6,8 @@ import Logo from './components/Logo'
 import ContactInfo from './components/ContactInfo'
 import Footer from './components/Footer'
 
-const TEXT1 = "Abbiamo deciso di rifarci il look! Il sito è in pausa per qualche giorno perché stiamo preparando una vetrina tutta nuova e tante novità che non vediamo l'ora di mostrarti."
-const TEXT2 = "Ci scusiamo per il momentaneo disagio. Se hai urgenza di un ordine, contattaci tramite WhatsApp al numero in seguito."
+const TEXT1 = "Coming Soon..."
+const TEXT2 = ""
 
 const ease = [0.25, 0.46, 0.45, 0.94] as const
 
@@ -64,7 +64,7 @@ export default function Home() {
             {TEXT2}
           </motion.p>
 
-          <ContactInfo isVisible={typingDone} />
+          {/* <ContactInfo isVisible={typingDone} /> */}
         </div>
       </div>
 

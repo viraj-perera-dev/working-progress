@@ -71,7 +71,8 @@ export default function Logo({ onComplete }: LogoProps) {
         style={{ willChange: 'transform, opacity' }}
         className=""
       >
-        <Image src="/logo.png" alt="Logo" width={500} height={500} className="md:w-[40vw]  w-[60vw] mx-auto h-auto object-contain" priority />
+        {/* <Image src="/logo.png" alt="Logo" width={500} height={500} className="md:w-[40vw]  w-[60vw] mx-auto h-auto object-contain" priority /> */}
+        <h1 className="text-4xl font-bold">GERMANO POMARI</h1>
       </motion.div>
     </div>
   )
